@@ -1,0 +1,10 @@
+.about {
+  padding: 80px 20px;
+  text-align: center;
+  background: white;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}

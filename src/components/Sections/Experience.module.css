@@ -1,0 +1,115 @@
+.experience {
+  padding: 80px 20px;
+  background: #f8f9fa; 
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.experience h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 50px;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 50px; 
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  background-color: #dee2e6;
+  border-radius: 2px;
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.timelineDot {
+  position: absolute;
+  left: 20px;
+  top: 8px;
+  transform: translateX(-50%);
+  width: 15px;
+  height: 15px;
+  background-color: white;
+  border: 3px solid #007bff;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.timelineContent {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e9ecef;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.period {
+  background-color: #e9ecef;
+  color: #555;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.role {
+  font-style: italic;
+  font-weight: 600;
+  color: #0056b3;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.timelineContent ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.timelineContent li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 30px;
+  }
+  .timeline::before,
+  .timelineDot {
+    left: 10px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

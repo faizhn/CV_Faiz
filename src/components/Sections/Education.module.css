@@ -1,0 +1,86 @@
+.education {
+  padding: 80px 20px;
+  background: white;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.education h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 50px;
+}
+
+.educationGrid {
+  display: grid;
+  grid-template-columns: 1fr; 
+  gap: 30px;
+}
+
+.educationCard {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background-color: #f8f9fa;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.educationCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.iconWrapper {
+  flex-shrink: 0;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  background-color: #007bff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.details {
+  text-align: left;
+}
+
+.details h3 {
+  font-size: 1.3rem;
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.school {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #555;
+  margin: 0 0 8px 0;
+}
+
+.year {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .educationGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.educationGrid:has(:last-child:first-child) {
+  grid-template-columns: 1fr;
+  max-width: 450px; 
+  margin: 0 auto;
+}
